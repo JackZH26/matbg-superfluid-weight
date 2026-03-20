@@ -1,0 +1,92 @@
+{
+  "single_k": {
+    "s_wave": {
+      "D_total": 585.1196682871538,
+      "D_conv": 211.05972208914704,
+      "D_geom": 374.05994619800674,
+      "geom_percent": 63.92879379580739,
+      "E_gap_meV": 1.0150872660209393,
+      "n_bands_kept": 20
+    },
+    "sublattice_s": {
+      "D_total": 739.5243435092482,
+      "D_conv": 366.494382839467,
+      "D_geom": 373.0299606697812,
+      "geom_percent": 50.44187712599839,
+      "E_gap_meV": 0.5294162598975181,
+      "n_bands_kept": 20
+    },
+    "nematic_d": {
+      "D_total": 358.8393401118005,
+      "D_conv": 0.0,
+      "D_geom": 358.8393401118005,
+      "geom_percent": 100.0,
+      "E_gap_meV": 0.1743621450828181,
+      "n_bands_kept": 20
+    }
+  },
+  "bz_averaged": {
+    "s_wave": {
+      "D_total": 300.1939990824012,
+      "D_conv": 11.825106640420678,
+      "D_geom": 288.3688924419805,
+      "geom_percent": 96.06084509465,
+      "n_k": 8,
+      "n_pts": 64,
+      "n_bands_kept": 20,
+      "pairing": "s_wave",
+      "Delta0_meV": 1.0,
+      "time_seconds": 7.801674842834473
+    },
+    "sublattice_s": {
+      "D_total": 300.8591471801889,
+      "D_conv": 15.073641461106321,
+      "D_geom": 285.7855057190826,
+      "geom_percent": 94.98980117361083,
+      "n_k": 8,
+      "n_pts": 64,
+      "n_bands_kept": 20,
+      "pairing": "sublattice_s",
+      "Delta0_meV": 1.0,
+      "time_seconds": 7.760299444198608
+    },
+    "nematic_d": {
+      "D_total": 289.3186773312936,
+      "D_conv": 5.57943243862485,
+      "D_geom": 283.73924489266875,
+      "geom_percent": 98.07152704758292,
+      "n_k": 8,
+      "n_pts": 64,
+      "n_bands_kept": 20,
+      "pairing": "nematic_d",
+      "Delta0_meV": 1.0,
+      "time_seconds": 8.086929559707642
+    }
+  },
+  "convergence": [
+    {
+      "n_keep": 6,
+      "D_total": 392.3957732054109,
+      "D_geom": 181.3534674071031,
+      "geom_percent": 46.21697780423552
+    },
+    {
+      "n_keep": 10,
+      "D_total": 451.773111003067,
+      "D_geom": 240.72174699844496,
+      "geom_percent": 53.283770356312935
+    },
+    {
+      "n_keep": 20,
+      "D_total": 585.1196682871538,
+      "D_geom": 374.05994619800674,
+      "geom_percent": 63.92879379580739
+    },
+    {
+      "n_keep": 40,
+      "D_total": 874.6405623155352,
+      "D_geom": 663.578018228276,
+      "geom_percent": 75.86865357256136
+    }
+  ]
+}

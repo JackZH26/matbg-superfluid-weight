@@ -1,0 +1,11 @@
+{
+  "best_parameters": {
+    "theta_deg": 1.05,
+    "vF_eVA": 2.1354,
+    "w0_meV": 110,
+    "w1_meV": -79.7,
+    "N_G": 5
+  },
+  "bandwidth_meV": 5.401219754418031,
+  "status": "ready_for_phase2"
+}
